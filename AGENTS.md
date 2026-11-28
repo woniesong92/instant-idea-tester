@@ -24,6 +24,7 @@ If the stage you are about to do depends on an open decision, stop and ask the h
 - **Never bend the rules to save an idea.** Apply the idea filters and exit rules as written. If you think a rule is wrong, tell the human; do not edit PLAN.md on your own.
 - **A kill is final.** Do not retry a killed idea with a new angle, price or creative.
 - **Build our own product.** Same category as the source is fine. Never copy its name, branding, design, copy or ad creatives.
+- **Never log in to Facebook or any Meta account.** Use the Ad Library signed out. If a browser is already signed in to Facebook, or Meta asks you to log in, stop and tell the human.
 - **No secrets in this repo.** It is public. Keys and tokens go in the deployment environment, never in a file here.
 
 ## What to do at each stage

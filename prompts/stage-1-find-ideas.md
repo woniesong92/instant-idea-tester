@@ -2,7 +2,7 @@
 
 Give the text below to an agent in a session with this repo attached. It runs stage 1 of the pipeline and stops at a shortlist for the human to pick from.
 
-Before using it, the agent's environment must reach the Meta Ad Library. An earlier attempt from a cloud session with headless Chromium was refused, so a real browser (for example Claude in Chrome) may be needed.
+Before using it, the agent's environment must reach the Meta Ad Library. An earlier attempt from a cloud session with headless Chromium was refused, so a real browser (for example Claude in Chrome) may be needed. The agent must never log in to Facebook.
 
 ```
 You're doing stage 1 (Find ideas) of the pipeline in this repo,
@@ -25,6 +25,11 @@ start dates. If you cannot get real results, stop and tell me exactly what
 you tried and what came back. Do not fall back on memory, web search or
 other sites, and do not present any idea without an Ad Library link you
 actually opened.
+
+Never log in to Facebook or any Meta account, and never accept a prompt
+to log in. Use the Ad Library signed out. If the browser is already
+signed in to Facebook, stop and tell me before searching. If Meta blocks
+searches or asks you to log in, stop and tell me what you saw.
 
 HOW TO SEARCH
 1. In the US library, search active video ads for consumer software. Use
