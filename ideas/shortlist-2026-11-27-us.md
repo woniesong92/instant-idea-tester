@@ -2,7 +2,7 @@
 
 Two ideas, judged against the filters in PLAN.md as of commit `bf717c3` (US target market, "Beatable", "Delivers what it promises", $29 one-time pass). This replaces [shortlist-2026-11-27.md](shortlist-2026-11-27.md), which used the old Korea filters.
 
-Only #1 passes all seven filters on the evidence. #2 has much stronger US evidence, but I could not find public reviews to prove filter 2, so it is shortlisted on condition that you accept or reject the advantage named below.
+Only #1 passes all seven filters on the evidence. **#2 is rejected:** it had no public reviews to prove filter 2. On 2026-11-27 the human chose to keep the rule against signing up in a source's funnel, so filter 2 cannot be shown. Its section is kept as a record.
 
 ## How the evidence was gathered
 
@@ -54,7 +54,7 @@ From [App Store reviews](https://apps.apple.com/us/app/pitch-trainer-ear-trainin
 
 ---
 
-## 2. Listing photos to video for realtors (source: VideoTour.AI). Conditional
+## 2. Listing photos to video for realtors (source: VideoTour.AI). Rejected (filter 2 unproven)
 
 - **Source:** VideoTour.AI, plus persona pages that run its ads ("Allison Carter, Realtor", "Alexander Montclair, Realtor", "Sarah Taylor, Realtor", "Top AI Tools for Realtors"). [US Ad Library search](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=videotour.ai&search_type=keyword_unordered)
 - **US evidence:** oldest active ad started Jul 18, 2025 (497 days, by far the longest seen). About 190 active ads across the brand page and the persona pages, with many distinct creatives.
