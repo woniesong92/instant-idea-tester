@@ -92,7 +92,7 @@ A test is measured in ad spend, not days. An idea is killed at the first checkpo
 | 1× price | $29 | Nobody has clicked the ad |
 | 3× price | $87 | Zero purchases |
 | 10× price | $290 | Revenue is under half of spend |
-| 20–30× price, after at least 3–4 days | $580–870 | Revenue is below spend |
+| 20× price, after at least 3 days | $580 | Revenue is below spend |
 
 - **Revenue** is cash collected through Stripe during the test, net of refunds.
 - **Pass** means revenue is equal to or above ad spend at the last checkpoint. The budget is then raised.
@@ -103,7 +103,7 @@ A test is measured in ad spend, not days. An idea is killed at the first checkpo
 
 These are not yet agreed.
 
-1. **Full test budget.** Undecided. It must be set before the pilot's ads launch: 20× or 30× the price, and a minimum run of 3 or 4 days.
+1. **Full test budget.** Decided 2026-11-27: 20× the price ($580 at $29), with a minimum run of 3 days.
 2. **Scaling.** Undecided. It is set when the first idea passes: how much the budget is raised, how often, and when a scaled product is stopped.
 3. **Ad production.** Undecided. It is set once the 2 pilot ideas are chosen: whether Claude makes the final Reels videos from screen recordings alone, or a person edits, narrates or appears in them.
 4. **Throughput.** The pilot runs 2 ideas. How many run at once after the pilot is undecided.
