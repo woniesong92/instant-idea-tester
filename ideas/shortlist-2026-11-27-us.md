@@ -2,7 +2,7 @@
 
 Two ideas, judged against the filters in PLAN.md as of commit `bf717c3` (US target market, "Beatable", "Delivers what it promises", $29 one-time pass). This replaces [shortlist-2026-11-27.md](shortlist-2026-11-27.md), which used the old Korea filters.
 
-Only #1 passes all seven filters on the evidence. **#2 is rejected:** it had no public reviews to prove filter 2. On 2026-11-27 the human chose to keep the rule against signing up in a source's funnel, so filter 2 cannot be shown. Its section is kept as a record.
+Both ideas pass all seven filters on the evidence. VideoTour.AI, first shortlisted as #2, was rejected: it had no public reviews to prove filter 2, and on 2026-11-27 the human chose to keep the rule against signing up in a source's funnel. Its section is kept at the end as a record.
 
 ## How the evidence was gathered
 
@@ -54,7 +54,51 @@ From [App Store reviews](https://apps.apple.com/us/app/pitch-trainer-ear-trainin
 
 ---
 
-## 2. Listing photos to video for realtors (source: VideoTour.AI). Rejected (filter 2 unproven)
+## 2. Speaking-voice feedback for people who sound flat or rushed (source: Vocal Image)
+
+Log ID 070.
+
+- **Source:** Vocal Image: AI Speaking Coach, which also runs ads as "Speak with Impact". [US Ad Library search](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=vocal%20image&search_type=keyword_exact_phrase)
+- **US evidence:** oldest active ad started Mar 19, 2026 (253 days). About 120 active ads, grouped into creatives of 2 to 3 ads each. Distinct hooks include "Your tone decides if they listen or forget", "Bad openers make small talk die fast", "Your brain freezes when people are watching", "How rare is your voice type?", and "In panels and meetings, clear articulation makes your ideas easier to follow".
+- **Landing page:** [vocalimage.app](https://www.vocalimage.app/en/), an "AI Speaking Coach for Communication Skills". It claims 4M downloads and also has voice feminisation and masculinisation pages. There is an [App Store listing](https://apps.apple.com/us/app/vocal-image-speaking-coach/id1535324205) with a 4.5 rating from 11K ratings.
+- **Price and model:** a subscription. Reviews quote about $80–90 a year, charged on day one of the "trial"; a monthly plan also exists.
+- **First 3 seconds:** the app's screen ("AI communication coach. Speak with authority") over a black-and-white portrait, and UGC of people speaking on a street, on a stage or in a meeting, with caption hooks.
+
+### Where the source falls short
+
+From [App Store reviews](https://apps.apple.com/us/app/vocal-image-speaking-coach/id1535324205?see-all=reviews), read on 2026-11-27:
+
+| Problem | Review |
+| --- | --- |
+| Exercises ignore the user's goal and results | "they are just cycled randomly regardless of your goals, prior results, or progress" (Matthew-3XSQ, 02/26/2025). "it feels like I have the same daily plan as everyone else" (Thesammyd, Nov 5) |
+| The AI feedback is unreliable | The AI coach "hallucinates filler words, and doesn't really give advice tailored to your submitted recordings" (Matthew-3XSQ). The role-play assessment "doesn't feel true to life" (Thesammyd) |
+| The metrics don't tell the user what to change | "I don't really care or understand what my average gigahertz is… hard to correlate what exactly I'm doing to improve" (icytime, 01/21/2025) |
+| There is a lot of filler content | Users are asked to "sit and listen to two AI bots talk to each other" for 11 minutes (Aimayli, Sep 4), and the instructions don't match the demo videos (icytime; Matthew-3XSQ) |
+| Billing feels like a trap | The "trial" charges $80 on day one (Grimmjoww578912) |
+
+### How we are better
+
+1. **One measured goal at a time.** The user picks one problem (monotone, too fast, or filler words). Every session targets it, and the next drill is chosen from the last recording's numbers.
+2. **Plain feedback built on transcription we can check.** Results read like "you said 'um' 7 times — here they are" with the exact moments marked in the transcript. Pitch variety is shown as a line against a target band, not in hertz.
+3. **Practice, not watching.** A session is 3 minutes of speaking: read, get feedback, one drill, read again, see the before/after numbers. There are no AI lectures.
+
+### Filters
+
+| # | Filter | Result | Reason |
+| --- | --- | --- | --- |
+| 1 | Proven in the US | Pass | 253 days running, about 120 active ads, at least 5 hooks |
+| 2 | Beatable | Pass | Reviews name specific failures (random plans, invented filler words, unreadable metrics), and each of our differences can be checked in a screen recording |
+| 3 | Niche | Pass, with a condition | The source sells to anyone who speaks. Ours targets one group: professionals told they sound monotone or rushed in meetings and presentations. Ads and copy must stay with that group |
+| 4 | Demo-able | Pass | The user speaks one sentence, a flat pitch line appears, they repeat it, and the line moves into the target band |
+| 5 | Small | Pass | Recording in the browser, pitch tracking in JavaScript, speech-to-text through an API at a few cents per user, and a short drill library |
+| 6 | Delivers what it promises | Pass, on one condition | The ad must promise measured feedback on pitch variety, pace and filler words, not "speak with authority", which depends on practice |
+| 7 | Fits the offer | Pass | $29 once against about $80–90 a year; an easy buy before a big presentation or interview |
+
+**Our version:** a mobile web app for professionals who sound flat or rushed. The user reads a 20-second passage and immediately sees three numbers with plain explanations: pitch variety, words per minute, and filler words marked in the transcript. They pick one to fix, do a 1-minute drill aimed at it, read again, and see the change. History shows each number over time. It gets our own name, design and copy, and uses no AI talking heads.
+
+---
+
+## Rejected: listing photos to video for realtors (source: VideoTour.AI)
 
 - **Source:** VideoTour.AI, plus persona pages that run its ads ("Allison Carter, Realtor", "Alexander Montclair, Realtor", "Sarah Taylor, Realtor", "Top AI Tools for Realtors"). [US Ad Library search](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=videotour.ai&search_type=keyword_unordered)
 - **US evidence:** oldest active ad started Jul 18, 2025 (497 days, by far the longest seen). About 190 active ads across the brand page and the persona pages, with many distinct creatives.
@@ -95,6 +139,8 @@ None of these is backed by a complaint about the source. Only advantage 1 is che
 ## Other ideas considered in this round
 
 VideoTour.AI is logged as 045, and 24 more are logged as 046–069 in [LOG.md](LOG.md). Most failed filter 5: they need a trained model, a large data set or a licensed catalogue (music transcription, coin ID, fishing maps, food scanners). Several failed filter 1, with only one active ad.
+
+A third round looked at 8 more ideas, logged as 070–077: teleprompters, practice tools, pregnancy trackers and speaking coaches.
 
 ## Hard to apply
 
