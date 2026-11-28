@@ -66,6 +66,8 @@ WHAT TO RECORD
   - landing page link, price and pricing model
   - what the first 3 seconds of their ad show
   - where the source falls short, with the reviews or screens that show it
+  - the money case from the "Money evidence" section of PLAN.md, including
+    the source's Sensor Tower or AppMagic revenue estimate and its date
   - each of the seven filters with pass and a one-line reason
   - one paragraph on the better version we would build, as our own
     product and not a copy

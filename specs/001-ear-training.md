@@ -31,6 +31,16 @@
 | 6 | Delivers what it promises | Yes | On first use the buyer hears real piano drills at their placed level and sees a score per skill. The ads promise drills and a score, not "you'll play by ear" |
 | 7 | Fits the offer | Yes | $29 once, against a source subscription; an impulse buy for a hobbyist |
 
+### Why it will make money
+
+| Field | What to write |
+| --- | --- |
+| Paid acquisition that lasts | The source has advertised continuously since at least Jun 29, 2026 (151 days on 2026-11-27) and runs about 160 active ads ([Ad Library](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&view_all_page_id=988649004329274&search_type=page)). An advertiser rarely keeps that many ads running for five months unless they pay back |
+| Revenue and scale | [Sensor Tower](https://app.sensortower.com/overview/6758199236?country=US), viewed 2026-11-27, App Store only: **$100K–500K revenue and 50K–100K downloads worldwide last month**. Ranked #72 top-grossing in Music in the US, and released only on Jan 27, 2026. That is $1–10 of revenue per download. Web-funnel sales through start.trypitchtrainer.app are not included, so the true total is higher |
+| Buyers pay this price | In-app purchases range from $2.99 to $59.99 (Sensor Tower summary). Reviews: "I think the subscription is worth the money!" (Blue_J, Oct 11); "it is worth every penny" (Lucca_Andy, Aug 22). Our $29 one-time price is within what buyers already pay |
+| Break-even maths | At $29 (before Stripe fees, as PLAN.md measures), we can afford a cost per purchase of up to $29. *Assumption:* a US Reels cost per click of about $1.00, which gives a break-even click-to-purchase rate of 3.4% (1.7% at a $0.50 click). Checkpoint 3 ($290 spend) needs about 5 purchases to survive, which tests this directly |
+| Biggest money risk | The source earns from subscriptions that renew, so it can pay more per buyer than our one-time $29 earns. We win only if more people buy, because the drill plays first and there's no subscription. Checkpoints 2 and 3 ($87 and $290) reveal whether that conversion is there |
+
 ## 3. Product scope
 
 | Field | What to write |

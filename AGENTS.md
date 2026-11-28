@@ -45,8 +45,9 @@ If the stage you are about to do depends on an open decision, stop and ask the h
 2. Keep an ad only if it has run 30 or more days and the advertiser runs several creative variants.
 3. Open the source's landing page and free flow, and read its public reviews on the App Store, Google Play and Trustpilot. Name the specific way our product would be clearly better, and record the reviews or screens that show the gap. Never enter personal data, sign up or pay in the source's funnel.
 4. Apply the remaining filters from PLAN.md. Drop any idea whose ad promises an outcome the product itself cannot deliver.
-5. Add one row to `ideas/LOG.md` for every idea you looked at, including the ones that failed a filter.
-6. Skip any idea already in the log.
+5. Record the source's revenue and download estimates from Sensor Tower or AppMagic, viewed signed out, with the date. Prefer sources with real money behind them.
+6. Add one row to `ideas/LOG.md` for every idea you looked at, including the ones that failed a filter.
+7. Skip any idea already in the log.
 
 ### Stage 2 in detail
 

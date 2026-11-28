@@ -18,7 +18,7 @@ These hold for every idea. An idea that needs an exception is dropped, not accom
 | --- | --- |
 | Source market | United States |
 | Target market | United States |
-| Idea source | Meta Ad Library for demand; the source's own pages and public reviews to judge whether we can beat it |
+| Idea source | Meta Ad Library for demand; the source's own pages and public reviews to judge whether we can beat it; public revenue estimates from Sensor Tower or AppMagic, viewed signed out, to size the money |
 | Distribution | Paid Instagram Reels video ads only |
 | Builder | Claude |
 | Product form | English-language web app, mobile first, no social login |
@@ -62,6 +62,18 @@ An idea enters the pipeline only if it passes all seven. Each answer is recorded
 | 7 | Fits the offer | A consumer would buy it on impulse as a $29 one-year pass |
 
 Filter 1 is checked only in the Meta Ad Library. Filter 2 is checked against the source's own landing page and free flow, and its public reviews on the App Store, Google Play and Trustpilot. Never enter personal data, sign up or pay in a source's funnel to see more of it.
+
+## Money evidence
+
+Passing the filters shows an idea is buildable and honest. It does not show the idea will make money. Every spec must also make the money case from evidence, each item with its source and date:
+
+1. **The source pays to acquire buyers and keeps doing it:** ad persistence and ad count from the Ad Library.
+2. **The money is real:** the source's revenue and download estimates from Sensor Tower or AppMagic, and its chart rank where shown.
+3. **Buyers pay this price or more:** the source's price, and reviews that mention paying.
+4. **Our break-even maths:** the cost per purchase we can afford at our price, and the click-to-purchase rate that needs. Any assumption, such as cost per click, is labelled as an assumption and named as what the test checks.
+5. **The biggest money risk:** the one reason this could lose money even if the product is good.
+
+An idea whose money case rests on a claim with no source is not ready for approval.
 
 ## Verification standard
 

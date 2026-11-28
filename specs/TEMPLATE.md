@@ -35,6 +35,18 @@ Copy this file to `specs/NNN-name.md`, then replace the right-hand column of eac
 | 6 | Delivers what it promises | Yes or no | What the buyer sees on first use that proves the claim |
 | 7 | Fits the offer | Yes or no | Why a buyer pays $29 on impulse |
 
+### Why it will make money
+
+Every item cites its source and date. See "Money evidence" in PLAN.md.
+
+| Field | What to write |
+| --- | --- |
+| Paid acquisition that lasts | Days the source has advertised, and active ad count |
+| Revenue and scale | The source's monthly revenue and download estimates (Sensor Tower or AppMagic) and chart rank, with the date |
+| Buyers pay this price | The source's price, and reviews that mention paying |
+| Break-even maths | Our price, the cost per purchase we can afford, and the click-to-purchase rate needed at an assumed cost per click (labelled as an assumption) |
+| Biggest money risk | The one reason this could lose money even if the product is good, and which checkpoint would reveal it |
+
 ## 3. Product scope
 
 | Field | What to write |

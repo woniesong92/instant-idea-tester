@@ -31,6 +31,16 @@
 | 6 | Delivers what it promises | Yes | On first use the buyer sees three measured numbers from their own voice, with filler words they can play back. The ads promise measurement and drills, not "speak with authority" |
 | 7 | Fits the offer | Yes | $29 once, against about $80–90 a year; an easy buy before a presentation or interview |
 
+### Why it will make money
+
+| Field | What to write |
+| --- | --- |
+| Paid acquisition that lasts | The source has advertised continuously since at least Mar 19, 2026 (253 days on 2026-11-27) and runs about 120 active ads across two pages ([Ad Library](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=vocal%20image&search_type=keyword_exact_phrase)). The app has been on sale since Oct 2020 and still advertises, which suggests acquisition pays back |
+| Revenue and scale | [Sensor Tower](https://app.sensortower.com/overview/1535324205?country=US), viewed 2026-11-27, App Store only: **$100K–500K revenue and 5K–50K downloads worldwide last month**. That is $2–100 of revenue per download. Its site claims 4M downloads in total, and it has 11K App Store ratings |
+| Buyers pay this price | In-app purchases range from $7.99 to $129.99 (Sensor Tower summary). Reviews: "worth the $90 for the year" (Thesammyd, Nov 5); charged "80$ on day one" (Grimmjoww578912, 07/09/2023). Buyers already pay about 3× our $29 |
+| Break-even maths | At $29 (before Stripe fees), we can afford a cost per purchase of up to $29. *Assumption:* a US Reels cost per click of about $1.00, which gives a break-even click-to-purchase rate of 3.4% (1.7% at a $0.50 click). Speech-to-text costs under $10 per buyer per year even at the daily cap, so it doesn't change break-even. Checkpoint 3 ($290 spend) needs about 5 purchases to survive |
+| Biggest money risk | The source makes a lot per download from $80–130 annual plans, so it can afford expensive buyers. At $29 we need roughly 3× as many buyers per click to match. The browser also asks for microphone access before the first result, which may lose people. Checkpoints 2 and 3 ($87 and $290) reveal both |
+
 ## 3. Product scope
 
 | Field | What to write |
