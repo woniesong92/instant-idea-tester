@@ -16,7 +16,7 @@ I will pick 2 of them for the pilot. Stop there: do not write specs and do
 not build anything.
 
 CHECK ACCESS FIRST
-The only allowed idea source is the Meta Ad Library
+The only allowed source of demand evidence is the Meta Ad Library
 (facebook.com/ads/library). An earlier attempt from a cloud session using
 headless Chromium got an HTTP 403 and an empty result list, even with
 www.facebook.com and static.xx.fbcdn.net allowed. So before anything else,
@@ -32,22 +32,27 @@ signed in to Facebook, stop and tell me before searching. If Meta blocks
 searches or asks you to log in, stop and tell me what you saw.
 
 HOW TO SEARCH
-1. In the US library, search active video ads for consumer software. Use
-   many narrow keywords (specific hobbies, life events, professions, pets,
-   parenting, study, faith, fitness subgroups, small money tasks) rather
-   than generic terms like "AI app". Niche is a filter, so broad
-   categories are wasted effort.
+1. In the US library, search active video ads for consumer digital
+   products. Use many narrow keywords (specific hobbies, life events,
+   professions, pets, parenting, study, faith, fitness subgroups, small
+   money tasks) rather than generic terms like "AI app". Niche is a
+   filter, so broad categories are wasted effort. Favour products that do
+   work for the user (analyse, generate, give feedback, calculate) over
+   ones that mainly deliver lessons or routines.
 2. For each promising ad, open the advertiser's page in the Ad Library.
    Record the oldest active ad's start date and how many active ads and
    creative variants it runs. Keep it only at 30+ days with several
    variants.
 3. Open the advertiser's landing page. Record what the product does, the
-   price and the pricing model.
-4. Search the Korean library (country KR) for an equivalent advertiser,
-   using both Korean and English terms. Record the terms, the date and
-   what you found.
-5. Apply the remaining filters from PLAN.md as written. If a filter is
-   hard to judge, say so rather than guessing in the idea's favour.
+   price and the pricing model. Do not enter personal data, sign up or
+   pay.
+4. Read the source's public reviews on the App Store, Google Play and
+   Trustpilot. Record the most common complaints, with links and dates,
+   and name the specific way our product would be clearly better.
+5. Apply the remaining filters from PLAN.md as written. Drop any idea
+   whose ad promises an outcome the product cannot deliver by itself. If
+   a filter is hard to judge, say so rather than guessing in the idea's
+   favour.
 
 Look at enough candidates that the shortlist is a real selection: at
 least 30 considered.
@@ -60,15 +65,16 @@ WHAT TO RECORD
   - oldest active start date, number of active ads and variants
   - landing page link, price and pricing model
   - what the first 3 seconds of their ad show
-  - Korean search terms, date and result
+  - where the source falls short, with the reviews or screens that show it
   - each of the seven filters with pass and a one-line reason
-  - one paragraph on the version we would build for Korea, as our own
+  - one paragraph on the better version we would build, as our own
     product and not a copy
 
 RANKING
 Rank by strength of US evidence first (longest running, most variants),
-then by how clearly the value shows in 3 seconds, then by how small the
-build is. Prefer sources that sell a web app from a landing page over
+then by how large and checkable our advantage over the source is, then
+by how clearly the value shows in 3 seconds, then by how small the build
+is. Prefer sources that sell a web app from a landing page over
 App Store apps, since that is the purchase path we use.
 
 WHEN DONE

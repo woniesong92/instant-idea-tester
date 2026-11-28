@@ -2,7 +2,7 @@
 
 A system for producing a steady run of small, profitable software products, instead of iterating many times on one.
 
-It finds niche software that already sells through ads in the US, rebuilds it for Korea with Claude, and tests each product with Instagram Reels ads under fixed kill rules. Every idea gets one written spec before anything is built.
+It finds niche products that already sell through ads in the US, builds a clearly better one with Claude, and tests it with US Instagram Reels ads under fixed kill rules. Every idea gets one written spec before anything is built.
 
 ## Where things are
 
