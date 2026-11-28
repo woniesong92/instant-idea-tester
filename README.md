@@ -13,6 +13,7 @@ It finds niche software that already sells through ads in the US, rebuilds it fo
 | [specs/TEMPLATE.md](specs/TEMPLATE.md) | The spec format every idea must follow |
 | `specs/NNN-name.md` | One spec per idea, copied from the template |
 | [ideas/LOG.md](ideas/LOG.md) | Every idea considered, so none is shortlisted twice |
+| [prompts/](prompts/) | Ready-to-paste prompts that start an agent on a pipeline stage |
 | `evidence/NNN-name/` | Screenshots and video that verify each build |
 
 ## Status
