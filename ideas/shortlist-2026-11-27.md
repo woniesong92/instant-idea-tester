@@ -1,6 +1,8 @@
 # Stage 1 shortlist, 2026-11-27
 
-Five ideas that pass all seven idea filters, ranked. Pick 2 for the pilot.
+> **Superseded** by [shortlist-2026-11-27-us.md](shortlist-2026-11-27-us.md). This shortlist used the Korea filters, which PLAN.md dropped on 2026-11-27. Kept as a record.
+
+Five ideas that passed all seven of the old idea filters, ranked.
 
 Ranking follows the stage 1 prompt: strength of US evidence first (longest running, most variants), then how clearly the value shows in 3 seconds, then build size. All five sell through a web funnel from a landing page, not through an app store.
 
